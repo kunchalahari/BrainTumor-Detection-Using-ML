@@ -6,9 +6,8 @@ import numpy as np
 app = Flask(__name__)
 
 # Load model
-import os
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-model = tf.keras.models.load_model(os.path.join(BASE_DIR, "brain_tumor_model.h5"), compile=False)
+model = tf.keras.models.load_model("brain_tumor_model.h5")
+
 
 # Class labels
 classes = ['glioma', 'meningioma', 'notumor', 'pituitary']
